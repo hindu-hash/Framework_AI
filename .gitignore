@@ -1,0 +1,24 @@
+
+# =============================================================================
+# .gitignore — Files and directories excluded from Git tracking
+# =============================================================================
+
+#  Dependencies 
+node_modules/
+
+
+# Environment & secrets 
+.env
+
+#  Playwright test artifacts 
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/playwright/.auth/
+
+
+#  Tool / IDE config (local caches, not project files) 
+.claude/
+.commandcode/
+.playwright-cli/
+.playwright-mcp/

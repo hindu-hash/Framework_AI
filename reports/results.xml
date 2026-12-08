@@ -1,0 +1,78 @@
+<testsuites id="" name="" tests="12" failures="0" skipped="0" errors="0" time="38.59531600000011">
+<testsuite name="web\login-data-driven.spec.ts" timestamp="2026-12-08T21:30:44.741Z" hostname="chromium" tests="5" failures="0" skipped="0" time="108.424" errors="0">
+<testcase name="Valid login - phaniatw12@gmail.com / atw@123 @master @datadriven @regression @web" classname="web\login-data-driven.spec.ts" time="26.114">
+<system-out>
+<![CDATA[✅ Data-driven login case 'Valid login' completed successfully!
+]]>
+</system-out>
+</testcase>
+<testcase name="Invalid login - abcxyz@xyz.com / abcxyx @master @datadriven @regression @web" classname="web\login-data-driven.spec.ts" time="22.241">
+<system-out>
+<![CDATA[✅ Data-driven login case 'Invalid login' completed successfully!
+]]>
+</system-out>
+</testcase>
+<testcase name="Invalid login -   / abcxyx @master @datadriven @regression @web" classname="web\login-data-driven.spec.ts" time="22.309">
+<system-out>
+<![CDATA[✅ Data-driven login case 'Invalid login' completed successfully!
+]]>
+</system-out>
+</testcase>
+<testcase name="Invalid login - abcxyz@xyz.com /   @master @datadriven @regression @web" classname="web\login-data-driven.spec.ts" time="18.397">
+<system-out>
+<![CDATA[✅ Data-driven login case 'Invalid login' completed successfully!
+]]>
+</system-out>
+</testcase>
+<testcase name="Invalid login -   /   @master @datadriven @regression @web" classname="web\login-data-driven.spec.ts" time="19.363">
+<system-out>
+<![CDATA[✅ Data-driven login case 'Invalid login' completed successfully!
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="web\tutorialsninja-web.spec.ts" timestamp="2026-12-08T21:30:44.741Z" hostname="chromium" tests="7" failures="0" skipped="0" time="140.11" errors="0">
+<testcase name="User registration flow @master @sanity @regression @web" classname="web\tutorialsninja-web.spec.ts" time="25.098">
+<system-out>
+<![CDATA[✅ User registration completed successfully!
+]]>
+</system-out>
+</testcase>
+<testcase name="Valid login flow @master @sanity @regression @web" classname="web\tutorialsninja-web.spec.ts" time="23.271">
+<system-out>
+<![CDATA[✅ Valid login completed successfully!
+]]>
+</system-out>
+</testcase>
+<testcase name="Invalid login flow @master @sanity @regression @web" classname="web\tutorialsninja-web.spec.ts" time="25.649">
+<system-out>
+<![CDATA[✅ Invalid login rejected successfully!
+]]>
+</system-out>
+</testcase>
+<testcase name="Logout flow @master @sanity @regression @web" classname="web\tutorialsninja-web.spec.ts" time="25.472">
+<system-out>
+<![CDATA[✅ Logout completed successfully!
+]]>
+</system-out>
+</testcase>
+<testcase name="Product search flow @master @sanity @regression @web" classname="web\tutorialsninja-web.spec.ts" time="15.577">
+<system-out>
+<![CDATA[✅ Product search completed successfully!
+]]>
+</system-out>
+</testcase>
+<testcase name="Add product to cart @master @sanity @regression @web" classname="web\tutorialsninja-web.spec.ts" time="9.851">
+<system-out>
+<![CDATA[✅ Product added to cart successfully!
+]]>
+</system-out>
+</testcase>
+<testcase name="End-to-end shopping flow @master @sanity @regression @end-to-end @web" classname="web\tutorialsninja-web.spec.ts" time="15.192">
+<system-out>
+<![CDATA[✅ End-to-end shopping flow completed successfully!
+]]>
+</system-out>
+</testcase>
+</testsuite>
+</testsuites>
